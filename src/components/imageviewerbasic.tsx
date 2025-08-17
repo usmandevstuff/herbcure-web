@@ -55,7 +55,7 @@ const ImageViewer_Basic = ({
             alt={`${imageTitle ?? "Image"} - Preview`}
             width="100%"
             className={cn(
-              "h-auto w-full rounded-lg object-contain transition-opacity hover:opacity-90",
+              " h-auto w-full rounded-lg object-contain transition-opacity hover:opacity-90",
               classNameThumbnailViewer
             )}
             onError={handleImgError}

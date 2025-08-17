@@ -29,7 +29,7 @@ const ProductCard = ({ product }: { product: ProductType }) => {
 
 
   return (
-    <div className="group flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition-all duration-300 hover:shadow-md sm:flex-row dark:border-gray-800 dark:bg-gray-900">
+    <div className="my-4 group flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm transition-all duration-300 hover:shadow-md sm:flex-row dark:border-gray-800 dark:bg-gray-900">
       {/* Image section */}
       <div className="relative h-52 w-full bg-gradient-to-br from-amber-50 via-lime-50 to-emerald-50 sm:h-auto sm:w-2/5 dark:from-gray-900 dark:via-emerald-950/20 dark:to-gray-900">
 
@@ -44,7 +44,7 @@ const ProductCard = ({ product }: { product: ProductType }) => {
           <div className="h-full w-full transition-all duration-500 group-hover:scale-[1.05] group-hover:rotate-1">
             <ImageViewer
               imageUrl={product.images[0]}
-              classNameThumbnailViewer="rounded-lg w-full h-full object-contain drop-shadow-lg"
+              classNameThumbnailViewer="rounded-lg w-full h-[200px] sm:h-full object-contain drop-shadow-lg"
             />
           </div>
         </div>
@@ -161,32 +161,27 @@ const ProductCard = ({ product }: { product: ProductType }) => {
           </div>
 
           {/* Action buttons */}
-          <div className="flex space-x-1">
+          <div className="flex flex-col gap-3 w-full">
             <QuantityInput
               quantity={quantity}
               onChange={(value) => setQuantity(value)}
-              className=""
+              className="w-full"
             />
-            {/* <Button
-              variant="outline"
-              onClick={() => {}}
-              className="border-gray-300 bg-white text-gray-700 hover:border-amber-500 hover:bg-amber-50 hover:text-amber-700 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:border-amber-600 dark:hover:bg-amber-950/30"
-            >
-              Details
-            </Button> */}
-            <Button
-              variant="outline"
-              onClick={() => handleAddToCart(quantity)}
-              className="border-emerald-200 bg-white text-emerald-700 hover:border-emerald-500 hover:bg-emerald-50 hover:text-emerald-700 dark:border-emerald-900 dark:bg-gray-800 dark:text-emerald-200 dark:hover:border-emerald-700 dark:hover:bg-emerald-950/30"
-            >
-              Add to bag
-            </Button>
-            <Button
-              onClick={() => {}}
-              className="bg-emerald-700 text-white hover:bg-emerald-800 dark:bg-emerald-700 dark:hover:bg-emerald-600"
-            >
-              Buy now
-            </Button>
+            <div className="flex flex-col sm:flex-row gap-2 w-full">
+              <Button
+                variant="outline"
+                onClick={() => handleAddToCart(quantity)}
+                className="flex-1 border-emerald-200 bg-white text-emerald-700 hover:border-emerald-500 hover:bg-emerald-50 hover:text-emerald-700 dark:border-emerald-900 dark:bg-gray-800 dark:text-emerald-200 dark:hover:border-emerald-700 dark:hover:bg-emerald-950/30"
+              >
+                Add to bag
+              </Button>
+              <Button
+                onClick={() => {}}
+                className="flex-1 bg-emerald-700 text-white hover:bg-emerald-800 dark:bg-emerald-700 dark:hover:bg-emerald-600"
+              >
+                Buy now
+              </Button>
+            </div>
           </div>
         </div>
       </div>
