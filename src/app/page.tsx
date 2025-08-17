@@ -1,6 +1,5 @@
 import ProductList from "@/components/ProductList";
 import Image from "next/image";
-import ProductCardNew from "@/components/ProductCardNew";
 
 const Homepage = async ({
   searchParams,

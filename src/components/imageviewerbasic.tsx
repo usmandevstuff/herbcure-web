@@ -49,6 +49,7 @@ const ImageViewer_Basic = ({
       <DialogTrigger asChild>
         <div className={cn("cursor-pointer", className)}>
           {/* You can swap this with your preferred image optization technique, like using  next/image */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={thumbnailUrl || imageUrl}
             alt={`${imageTitle ?? "Image"} - Preview`}
@@ -78,6 +79,7 @@ const ImageViewer_Basic = ({
                 <>
                   <TransformComponent>
                     {/* You can swap this with your preferred image optization technique, like using  next/image */}
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={imageUrl}
                       alt={`${imageTitle ?? "Image"} - Full`}

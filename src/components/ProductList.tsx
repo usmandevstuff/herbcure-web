@@ -1,9 +1,7 @@
 import { ProductsType } from "@/types";
-import Categories from "./Categories";
 import ProductCard from "./ProductCard";
 import Link from "next/link";
 import Filter from "./Filter";
-import ProductCardNew from "@/components/ProductCardNew";
 
 // TEMPORARY
 const products: ProductsType = [

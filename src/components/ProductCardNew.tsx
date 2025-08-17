@@ -4,10 +4,6 @@ import ImageViewer from "@/components/imageviewerbasic";
 import PriceFormat_Sale from "@/components/priceformatsale";
 import { Button } from "@/components/ui/button";
 
-import useCartStore from "@/stores/cartStore";
-import { useState } from "react";
-import { toast } from "react-toastify";
-
 const DEFAULT_IMAGE_URL =
   "";
 
